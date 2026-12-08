@@ -45,12 +45,12 @@ Total: **7,397** lines of code across **82** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 2 | 2 | 0 | 1 | 1 | 1 |
-| 90d | 2026-09-08 | 2 | 2 | 0 | 2 | 1 | 14 |
-| last180d | 2026-06-10 | 2 | 2 | 0 | 3 | 1 | 14 |
-| 360d | 2025-12-12 | 12 | 14 | 0 | 13 | 1 | 58 |
-| last720d | 2024-12-17 | 12 | 14 | 0 | 13 | 1 | 70 |
+| 30d | 2026-11-08 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 2 | 2 | 0 | 1 | 1 | 1 |
+| 90d | 2026-09-09 | 2 | 2 | 0 | 2 | 1 | 14 |
+| last180d | 2026-06-11 | 2 | 2 | 0 | 3 | 1 | 14 |
+| 360d | 2025-12-13 | 12 | 14 | 0 | 13 | 1 | 58 |
+| last720d | 2024-12-18 | 12 | 14 | 0 | 13 | 1 | 70 |
 
 ## Improve this data
 
@@ -61,4 +61,4 @@ Install metadata for opencode-anthropic-login-via-cli lives in the [x-cmd/instal
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:38:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:28:05Z._
